@@ -1,0 +1,15 @@
+﻿# 编译输出目录
+bin/
+
+# IDE配置文件（可选，如果你想排除的话）
+# .classpath
+# .project
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.swp
+*.bak
+*.tmp
